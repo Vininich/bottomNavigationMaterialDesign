@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pink_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Library"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/pink_primary" />
+
+        <!-- Grid Layout -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:layout_marginTop="12dp">
+
+            <!-- Item 1 -->
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="180dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="6dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lib_1" />
+
+            <!-- Item 2 -->
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="180dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="6dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lib_2" />
+
+            <!-- Item 3 -->
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="180dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="6dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lib_3" />
+
+            <!-- Item 4 -->
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="180dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="6dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lib_4" />
+
+        </GridLayout>
+
+    </LinearLayout>
+
+</ScrollView>
